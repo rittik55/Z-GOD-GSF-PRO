@@ -78,25 +78,6 @@ The signed APK will be generated at `/sdcard/Download/ZGOD_GSF_Pro_v3_Glass.apk`
 
 ## Project Structure
 
-```text
-├── AndroidManifest.xml
-├── compile.sh
-├── res/
-│   ├── drawable/
-│   │   ├── ic_launcher_background.xml
-│   │   └── ic_launcher_foreground.xml
-│   └── mipmap-anydpi-v26/
-│       └── ic_launcher.xml
-└── src/
-    ├── com/zgod/gsf/
-    │   ├── MainActivity.java       # Programmatic Glass UI & Navigation
-    │   ├── GlassTheme.java         # Specular Liquid Glass & Theme Presets
-    │   ├── GsfEngine.java          # Shizuku 5-Layer & SELinux-Safe Root Engine
-    │   └── ApkShareProvider.java   # In-app APK Sharing Provider
-    ├── rikka/shizuku/              # Lightweight Native Shizuku Client
-    └── moe/shizuku/                # Binder AIDL Interfaces
-```
-
 ---
 
 ## Developer
