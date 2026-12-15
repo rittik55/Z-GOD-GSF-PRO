@@ -53,6 +53,7 @@ Unlike standard apps that fail on newer Android versions due to restricted `READ
 
 > **Compatibility Note:** Root (SU) mode generally works across Android 8–16+. Non-root Shizuku extraction works on most Android 14/15 builds, though availability on newer Android 16/17 ROMs or updated GMS builds may vary depending on vendor and SELinux restrictions.
 
+---
 
 ## Developer
 
