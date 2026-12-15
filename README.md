@@ -53,32 +53,6 @@ Unlike standard apps that fail on newer Android versions due to restricted `READ
 
 > **Compatibility Note:** Root (SU) mode generally works across Android 8–16+. Non-root Shizuku extraction works on most Android 14/15 builds, though availability on newer Android 16/17 ROMs or updated GMS builds may vary depending on vendor and SELinux restrictions.
 
----
-
-## Build from Source (Directly in Termux)
-
-This project uses **no Gradle, no AndroidX, and no external AARs**. You can compile and sign the APK directly on an Android device in Termux:
-
-```bash
-# 1. Install CLI build tools
-pkg update -y
-pkg install aapt aapt2 d8 apksigner openjdk-17 zip -y
-
-# 2. Place android.jar (API 34) at ~/android.jar
-# 3. Clone and compile
-git clone [https://github.com/rittik55/Z-GOD-GSF-Pro.git](https://github.com/rittik55/Z-GOD-GSF-Pro.git) ~/zgod_gsf_glass
-cd ~/zgod_gsf_glass
-chmod +x compile.sh
-./compile.sh
-```
-
-The signed APK will be generated at `/sdcard/Download/ZGOD_GSF_Pro_v3_Glass.apk`.
-
----
-
-## Project Structure
-
----
 
 ## Developer
 
